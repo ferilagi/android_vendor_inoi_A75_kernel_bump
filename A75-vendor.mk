@@ -1426,6 +1426,7 @@ PRODUCT_PACKAGES += \
     hwcomposer.mtk_common \
     libsimplehwc \
     android.hardware.graphics.allocator-V2-mediatek \
+    mapper.mediatek \
     vulkan.mali \
     libDefaultFpsActor \
     libFrameRecord \
@@ -1483,6 +1484,7 @@ PRODUCT_PACKAGES += \
     vendor_bin_hw_android_hardware_graphics_allocator-V2-service-mediatek_mt6789 \
     vendor_lib64_egl_libGLES_mali_so \
     vendor_lib64_hw_android_hardware_graphics_allocator-V2-mediatek_so \
+    vendor_lib64_hw_mapper_mediatek_so \
     vendor_lib64_hw_vulkan_mali_so \
     vendor_lib64_arm_graphics-V5-ndk_so \
     vendor_lib64_libaiselector_so \
