@@ -27400,13 +27400,6 @@ install_symlink {
 }
 
 install_symlink {
-    name: "vendor_lib64_hw_mapper_mediatek_so",
-    soc_specific: true,
-    installed_location: "lib64/hw/mapper.mediatek.so",
-    symlink_target: "/vendor/lib64/hw/mt6789/mapper.mediatek.so",
-}
-
-install_symlink {
     name: "vendor_lib64_hw_vulkan_mali_so",
     soc_specific: true,
     installed_location: "lib64/hw/vulkan.mali.so",
